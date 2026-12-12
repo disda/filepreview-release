@@ -1,0 +1,73 @@
+name: Bug Report
+description: Report a bug, crash, or file preview rendering issue
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report an issue! Please search existing issues first to avoid duplicates.
+
+  - type: dropdown
+    id: edition
+    attributes:
+      label: Edition
+      description: Where did you install FilePreview from?
+      options:
+        - Desktop Installer (filepreview.app / GitHub Releases)
+        - Microsoft Store
+    validations:
+      required: true
+
+  - type: input
+    id: app_version
+    attributes:
+      label: FilePreview Version
+      description: Found in FilePreview Settings
+      placeholder: e.g. 0.1.907.0
+    validations:
+      required: true
+
+  - type: input
+    id: os_version
+    attributes:
+      label: Windows Version
+      description: Run `winver` to check your Windows build
+      placeholder: e.g. Windows 11 24H2 (26100)
+    validations:
+      required: true
+
+  - type: input
+    id: file_format
+    attributes:
+      label: Affected File Format(s)
+      placeholder: e.g. .docx, .xlsx, .pptx, .pdf, .md
+    validations:
+      required: false
+
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the issue clearly, along with what you expected to happen.
+    validations:
+      required: true
+
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to Reproduce
+      placeholder: |
+        1. Open Windows File Explorer with Preview Pane enabled (Alt + P)
+        2. Select a ... file
+        3. Observe ...
+    validations:
+      required: false
+
+  - type: textarea
+    id: attachments
+    attributes:
+      label: Screenshots / Sample File / Logs
+      description: Drag and drop screenshots or a non-sensitive sample file if applicable.
+    validations:
+      required: false

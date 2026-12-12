@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Official Website
+    url: https://filepreview.app
+    about: Product overview, documentation, and direct download
+  - name: Microsoft Store
+    url: https://apps.microsoft.com/detail/9p78zwp98d4q
+    about: Install FilePreview via Microsoft Store
+  - name: Online Feedback Form
+    url: https://filepreview.app/feedback/
+    about: Send private feedback or order/license inquiries without a GitHub account

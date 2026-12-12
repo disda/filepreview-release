@@ -1,0 +1,32 @@
+name: Feature or Format Request
+description: Suggest a new feature, improvement, or file format to support
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: category
+    attributes:
+      label: Request Type
+      options:
+        - New file format support
+        - Preview UI / interaction improvement
+        - Explorer / Everything / third-party integration
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve?
+      description: Describe your workflow and why this feature or format would help.
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Solution / Examples
+      description: Include file extensions, example files, or screenshots if relevant.
+    validations:
+      required: false
