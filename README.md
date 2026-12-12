@@ -7,7 +7,7 @@ This is the official public repository for FilePreview releases, release notes, 
 ## Download
 
 - [Microsoft Store](https://apps.microsoft.com/detail/9p78zwp98d4q) provides Store-managed installation and updates.
-- [Desktop edition](https://filepreview.app/#download) supports macro-enabled Office formats (`.docm`, `.xlsm`, `.pptm`) and custom text and code extensions. See [GitHub Releases](https://github.com/disda/filepreview-release/releases) for versioned downloads and SHA-256 checksums.
+- [Desktop edition](https://filepreview.app/#download) supports macro-enabled Office formats (`.docm`, `.xlsm`, `.pptm`) and custom text and code extensions.
 
 Microsoft Store purchases and desktop licenses are managed separately and do not transfer between editions.
 
@@ -22,7 +22,9 @@ The format manager shows which preview handler is active for each file type and 
 
 ## Privacy
 
-FilePreview renders documents on your Windows PC and does not upload their contents. The [Privacy Policy](https://filepreview.app/privacy/) describes usage analytics and other online services.
+Previews are rendered offline on your Windows PC. The files you preview, their names, and their paths stay on your device. FilePreview uses the standard Windows Shell Preview Handler interface (`IPreviewHandler`) in the existing File Explorer Preview Pane.
+
+In builds with the usage statistics switch, open **FilePreview Settings → Privacy** to stop automatic reporting. The [Privacy Policy](https://filepreview.app/privacy/) describes what the app sends and how to turn it off.
 
 ## Feedback
 
